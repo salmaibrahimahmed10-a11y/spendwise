@@ -1,0 +1,35 @@
+# README
+
+# SpendWise - Expense Tracker
+
+## Project Description
+SpendWise is a simple expense tracking website that helps users record and organize their daily expenses by category.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- Netlify
+
+## GitHub Repository
+https://github.com/salmaibrahimahmed10-a11y/spendwise
+
+## Live Website
+The Netlify live website URL will be added after deployment.
+
+## Deployment Summary
+The project is stored in a public GitHub repository and will be deployed using Netlify. Netlify will connect to GitHub and automatically publish updates when changes are pushed to the repository.
+
+## Challenges Faced
+- Organizing project files correctly.
+- Connecting HTML, CSS, and JavaScript.
+- Using Git commands to upload the project.
+- Preparing the website for deployment.
+
+## Lessons Learned
+- Creating and managing a GitHub repository.
+- Using Git add, commit, and push commands.
+- Organizing website files.
+- Deploying a website using Netlify.

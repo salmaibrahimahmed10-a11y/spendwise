@@ -1,0 +1,17 @@
+
+console.log("Welcome to SpendWise!");
+
+let expenses = [];
+
+function addExpense(name, amount, category) {
+    const expense = {
+        name: name,
+        amount: Number(amount),
+        category: category
+    };
+
+    expenses.push(expense);
+
+    console.log("Expense added successfully!");
+    console.log(expenses);
+}
